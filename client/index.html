@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Connect — J&amp;K, Bihar &amp; Jharkhand Student Guidance Portal</title>
+  <script src="js/core/theme.js"></script>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/home.css">
+</head>
+<body>
+  <header id="app-navbar"></header>
+
+  <main id="main-content">
+    <section class="container" aria-label="Hero">
+      <div id="hero-banner" class="hero-banner">
+        <div class="hero-overlay">
+          <span id="hero-eyebrow" class="hero-eyebrow">Jammu &amp; Kashmir · Bihar · Jharkhand</span>
+          <h1 id="hero-title" class="hero-title">Career Connect</h1>
+          <p id="hero-subtitle" class="hero-subtitle">Empowering students across J&amp;K, Bihar, and Jharkhand with personalized career guidance, verified college directories, counselling portals, and scholarships.</p>
+
+          <form id="hero-search-form" class="hero-search-form" role="search">
+            <label for="hero-state-select" class="sr-only">Choose state</label>
+            <select id="hero-state-select" class="hero-state-select" aria-label="Choose state">
+              <option value="all">All States</option>
+              <option value="jk">Jammu &amp; Kashmir</option>
+              <option value="br">Bihar</option>
+              <option value="jh">Jharkhand</option>
+            </select>
+            <label for="hero-search-input" class="sr-only">Search colleges or courses</label>
+            <input id="hero-search-input" type="search" placeholder="Search IIT Patna, BIT Mesra, NIT Srinagar, MBBS, Polytechnic..." autocomplete="off">
+            <button type="submit" class="btn btn-accent">Search Colleges</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="portals-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="portals-heading" class="section-title">State Counselling &amp; Official Portals</h2>
+            <p class="section-subtitle">Direct access to admission counselling boards, state student credit cards, and scholarship portals.</p>
+          </div>
+        </div>
+        <div id="state-portals-grid" class="grid grid-3" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="pillars-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="pillars-heading" class="section-title">Three Core Pillars for Your Future</h2>
+            <p class="section-subtitle">Practical tools built to guide students from Class 10 &amp; 12 to university admissions and financial aid.</p>
+          </div>
+        </div>
+        <div class="grid grid-3">
+          <article class="card card-interactive pillar-card">
+            <div class="pillar-icon" aria-hidden="true">🧭</div>
+            <h3>Personalized Career Guidance</h3>
+            <p class="muted">Take a weighted multi-step aptitude test to discover top-fit streams, career roadmaps, and matching colleges in your state.</p>
+            <a href="pages/test.html" class="btn btn-primary">Take Aptitude Test</a>
+          </article>
+          <article class="card card-interactive pillar-card">
+            <div class="pillar-icon" aria-hidden="true">🎓</div>
+            <h3>Multi-State College Directory</h3>
+            <p class="muted">Filter 280+ institutions across J&amp;K, Bihar, and Jharkhand by state, region, stream, hostel availability, and compare up to 3.</p>
+            <a href="pages/colleges.html" class="btn btn-primary">Browse Colleges</a>
+          </article>
+          <article class="card card-interactive pillar-card">
+            <div class="pillar-icon" aria-hidden="true">🏛️</div>
+            <h3>Schemes, Credit Cards &amp; Readiness</h3>
+            <p class="muted">Explore PMSSS, Bihar Student Credit Card, Guruji Student Credit Card, e-Kalyan, and verify your 7-document readiness checklist.</p>
+            <a href="pages/scholarships.html" class="btn btn-accent">Explore Schemes</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 id="featured-heading" class="section-title">Featured Institutions</h2>
+            <p id="featured-subtitle" class="section-subtitle">Premier central, state, and technical institutes across Jammu &amp; Kashmir, Bihar, and Jharkhand.</p>
+          </div>
+          <a href="pages/colleges.html" class="btn btn-outline">View All 280+ Colleges</a>
+        </div>
+        <div id="featured-colleges" class="grid grid-3" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="card about-panel">
+          <img src="assets/images/maa-devi.jpg" alt="Scenic campus and heritage landscape" loading="lazy">
+          <div>
+            <h2 id="about-heading" class="section-title">Built for Real-World Admissions</h2>
+            <p class="section-subtitle">Career Connect brings together official counselling portals (JKBOPEE, BCECEB, JCECEB), state student credit cards (BSCC &amp; GSCC), verified college fee/cutoff data, and document checklists in one fast, offline-capable platform.</p>
+            <div class="grid grid-2" style="margin-top: var(--space-5);">
+              <div>
+                <h3>Interactive Roadmaps</h3>
+                <p class="muted">Track milestones after 10th, after 12th, and during undergrad studies.</p>
+                <a href="pages/roadmap.html" class="btn btn-outline btn-sm" style="margin-top: var(--space-3);">Open Roadmaps</a>
+              </div>
+              <div>
+                <h3>Student Dashboard</h3>
+                <p class="muted">Shortlist colleges, save test reports, check documents, and print PDF summaries.</p>
+                <a href="pages/dashboard.html" class="btn btn-outline btn-sm" style="margin-top: var(--space-3);">Go to Dashboard</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="app-footer"></footer>
+  <script type="module" src="js/pages/home.js"></script>
+</body>
+</html>

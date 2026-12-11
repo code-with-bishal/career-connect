@@ -1,0 +1,12 @@
+{
+  "name": "career-connect-jk",
+  "version": "2.0.0",
+  "description": "Career Connect J&K - Zero-dependency career guidance, college directory, roadmaps, and student schemes platform",
+  "type": "module",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

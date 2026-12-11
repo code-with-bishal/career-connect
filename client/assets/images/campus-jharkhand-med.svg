@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Jharkhand Medical and Degree Campus Illustration">
+  <defs>
+    <linearGradient id="bg-jh-m" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#064e3b"/>
+      <stop offset="55%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-jh-m)"/>
+  <circle cx="670" cy="105" r="80" fill="#fbbf24" opacity="0.16"/>
+  <path d="M0 365 Q230 320 460 355 T800 335 L800 450 L0 450 Z" fill="#0f172a" opacity="0.48"/>
+  <g transform="translate(310,145)">
+    <rect x="0" y="25" width="180" height="150" rx="14" fill="#ffffff" opacity="0.14" stroke="#ccfbf1" stroke-width="4"/>
+    <rect x="74" y="55" width="32" height="90" rx="6" fill="#34d399"/>
+    <rect x="45" y="84" width="90" height="32" rx="6" fill="#34d399"/>
+  </g>
+  <text x="48" y="64" fill="#a7f3d0" font-family="system-ui, sans-serif" font-size="20" font-weight="700" letter-spacing="2">JHARKHAND MEDICAL &amp; DEGREE COLLEGES</text>
+  <text x="48" y="96" fill="#ffffff" font-family="system-ui, sans-serif" font-size="28" font-weight="800">Medical, Dental, Nursing &amp; State Universities</text>
+</svg>

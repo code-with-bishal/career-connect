@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scholarships, Credit Cards &amp; Loans — Career Connect</title>
+  <script src="../js/core/theme.js"></script>
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages/scholarships.css">
+</head>
+<body>
+  <header id="app-navbar"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Government Schemes, Credit Cards &amp; Loans</h1>
+        <p>Verified financial aid, student credit cards (BSCC, GSCC), scholarships (PMSSS, Bihar PMS, e-Kalyan), and free skilling across J&amp;K, Bihar &amp; Jharkhand.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card scheme-filters">
+          <div class="form-group">
+            <label for="scheme-search" class="form-label">Search Schemes</label>
+            <input id="scheme-search" type="search" class="form-control" placeholder="PMSSS, Student Credit Card, e-Kalyan, HIMAYAT, KYP...">
+          </div>
+          <div class="form-group">
+            <label for="scheme-state" class="form-label">State Scope</label>
+            <select id="scheme-state" class="form-control">
+              <option value="all">All States &amp; Central</option>
+              <option value="jk">Jammu &amp; Kashmir (+ Central)</option>
+              <option value="br">Bihar (+ Central)</option>
+              <option value="jh">Jharkhand (+ Central)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="scheme-category" class="form-label">Category</label>
+            <select id="scheme-category" class="form-control">
+              <option value="">All Categories</option>
+              <option value="Scholarship">Scholarships</option>
+              <option value="Skill Development">Skill Development</option>
+              <option value="Education Loan">Education Loans &amp; Credit Cards</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="scheme-authority" class="form-label">Authority</label>
+            <select id="scheme-authority" class="form-control">
+              <option value="">All Authorities</option>
+              <option value="Central Govt">Central Govt</option>
+              <option value="J&amp;K Govt">J&amp;K Govt</option>
+              <option value="Bihar Govt">Bihar Govt</option>
+              <option value="Jharkhand Govt">Jharkhand Govt</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="eligibility-category" class="form-label">Your Category</label>
+            <select id="eligibility-category" class="form-control">
+              <option value="">Any Category</option>
+              <option value="general">General / EWS</option>
+              <option value="obc">OBC / BC / EBC</option>
+              <option value="sc">SC</option>
+              <option value="st">ST</option>
+              <option value="minority">Minority</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="eligibility-income" class="form-label">Family Income</label>
+            <select id="eligibility-income" class="form-control">
+              <option value="">Any Income</option>
+              <option value="2">Up to ₹2 Lakh / yr</option>
+              <option value="2.5">Up to ₹2.5 Lakh / yr</option>
+              <option value="4.5">Up to ₹4.5 Lakh / yr</option>
+              <option value="8">Up to ₹8 Lakh / yr</option>
+            </select>
+          </div>
+          <div class="form-group" style="justify-content:flex-end;">
+            <label style="display:flex; align-items:center; gap:0.45rem; font-size:var(--text-sm); font-weight:600; cursor:pointer; padding-bottom:0.45rem;">
+              <input id="eligibility-girl" type="checkbox" style="width:16px;height:16px;accent-color:var(--color-primary);">
+              <span>Include Girl-Student Schemes</span>
+            </label>
+          </div>
+        </div>
+
+        <p id="schemes-count" class="muted" style="margin-bottom:var(--space-4);" aria-live="polite">Loading schemes...</p>
+        <div id="schemes-grid" class="grid grid-3"></div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="docs-heading">
+      <div class="container">
+        <div class="card card-body">
+          <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:var(--space-3); margin-bottom:var(--space-4);">
+            <div>
+              <h2 id="docs-heading">Real-Life Document Readiness Checklist</h2>
+              <p class="muted">Verify these 7 essential documents before applying on NSP, PMSSS, Bihar PMS / DRCC, or e-Kalyan / GSCC portals.</p>
+            </div>
+            <span id="docs-progress-badge" class="badge badge-success">0 / 7 Ready</span>
+          </div>
+          <div id="docs-checklist" class="docs-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="emi-heading">
+      <div class="container">
+        <div class="card emi-panel">
+          <div>
+            <h2 id="emi-heading">Education Loan &amp; Credit Card EMI Calculator</h2>
+            <p class="muted" style="margin-bottom:var(--space-4);">Estimate monthly repayment for Bihar Student Credit Card (4%), Guruji Student Credit Card (4%), PM Vidyalaxmi, or bank loans.</p>
+            <div class="grid grid-3">
+              <div class="form-group">
+                <label for="emi-amount" class="form-label">Loan Amount (₹)</label>
+                <input id="emi-amount" type="number" class="form-control" value="400000" min="10000" max="10000000" step="5000">
+              </div>
+              <div class="form-group">
+                <label for="emi-rate" class="form-label">Interest (% p.a.)</label>
+                <input id="emi-rate" type="number" class="form-control" value="4.0" min="0.5" max="25" step="0.1">
+              </div>
+              <div class="form-group">
+                <label for="emi-tenure" class="form-label">Tenure (Years)</label>
+                <input id="emi-tenure" type="number" class="form-control" value="10" min="1" max="20" step="1">
+              </div>
+            </div>
+          </div>
+          <div class="emi-results" aria-live="polite">
+            <div class="emi-stat"><span>Monthly EMI</span><strong id="emi-monthly">₹0</strong></div>
+            <div class="emi-stat"><span>Total Interest</span><strong id="emi-interest">₹0</strong></div>
+            <div class="emi-stat"><span>Total Payable</span><strong id="emi-total">₹0</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="app-footer"></footer>
+  <script type="module" src="../js/pages/scholarships.js"></script>
+</body>
+</html>

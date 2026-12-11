@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Jharkhand Technical and University Campus Illustration">
+  <defs>
+    <linearGradient id="bg-jh-t" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14532d"/>
+      <stop offset="55%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-jh-t)"/>
+  <circle cx="650" cy="100" r="78" fill="#4ade80" opacity="0.18"/>
+  <path d="M0 355 Q190 300 390 345 T800 330 L800 450 L0 450 Z" fill="#0f172a" opacity="0.48"/>
+  <g fill="none" stroke="#e2e8f0" stroke-width="4">
+    <rect x="220" y="170" width="110" height="150" rx="6" fill="#ffffff" fill-opacity="0.12"/>
+    <rect x="345" y="135" width="110" height="185" rx="6" fill="#ffffff" fill-opacity="0.18"/>
+    <rect x="470" y="170" width="110" height="150" rx="6" fill="#ffffff" fill-opacity="0.12"/>
+    <circle cx="400" cy="180" r="22" stroke="#fb923c" fill="#fb923c" fill-opacity="0.85"/>
+  </g>
+  <text x="48" y="64" fill="#bbf7d0" font-family="system-ui, sans-serif" font-size="20" font-weight="700" letter-spacing="2">JHARKHAND HIGHER EDUCATION</text>
+  <text x="48" y="96" fill="#ffffff" font-family="system-ui, sans-serif" font-size="28" font-weight="800">Engineering, Mining, Management &amp; Polytechnics</text>
+</svg>

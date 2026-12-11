@@ -1,0 +1,122 @@
+:root {
+  /* Modern Palette — Midnight Sapphire, Electric Teal & Coral Amber */
+  --color-bg: #f4f6fb;
+  --color-surface: #ffffff;
+  --color-surface-alt: #eaf0f8;
+  --color-surface-elevated: #ffffff;
+  --color-border: #dce4f2;
+  --color-border-strong: #c2cfe5;
+
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+  --color-text-subtle: #64748b;
+
+  /* Primary Royal Sapphire */
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-soft: #dbeafe;
+  --color-primary-text: #1d4ed8;
+
+  /* Vibrant Coral-Amber CTA Accent */
+  --color-accent: #f97316;
+  --color-accent-hover: #ea580c;
+  --color-accent-soft: #ffedd5;
+  --color-accent-text: #c2410c;
+
+  /* Status & Secondary Teal */
+  --color-success: #16a34a;
+  --color-success-soft: #dcfce7;
+  --color-warning: #d97706;
+  --color-warning-soft: #fef3c7;
+  --color-danger: #dc2626;
+  --color-danger-soft: #fee2e2;
+  --color-info: #0d9488;
+  --color-info-soft: #ccfbf1;
+
+  --gradient-brand: linear-gradient(135deg, #2563eb 0%, #0d9488 55%, #f97316 100%);
+  --gradient-hero: linear-gradient(135deg, #09152b 0%, #172554 52%, #0f3a4a 100%);
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
+  --text-sm: clamp(0.84rem, 0.81rem + 0.18vw, 0.92rem);
+  --text-base: clamp(0.95rem, 0.92rem + 0.2vw, 1.03rem);
+  --text-lg: clamp(1.1rem, 1.04rem + 0.3vw, 1.25rem);
+  --text-xl: clamp(1.35rem, 1.2rem + 0.7vw, 1.75rem);
+  --text-2xl: clamp(1.75rem, 1.45rem + 1.3vw, 2.45rem);
+  --text-hero: clamp(2.15rem, 1.55rem + 2.4vw, 3.35rem);
+
+  /* Spacing & Layout */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --container-max: 1240px;
+
+  /* Modern Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Crisp Layered Shadows */
+  --shadow-xs: 0 1px 3px rgba(15, 23, 42, 0.06);
+  --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 12px 28px rgba(37, 99, 235, 0.1);
+  --shadow-lg: 0 24px 52px rgba(15, 23, 42, 0.16);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 160ms var(--ease-out);
+  --transition-base: 280ms var(--ease-out);
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --color-bg: #070b14;
+  --color-surface: #0f172a;
+  --color-surface-alt: #18233a;
+  --color-surface-elevated: #131d33;
+  --color-border: #22314f;
+  --color-border-strong: #334872;
+
+  --color-text: #f1f5f9;
+  --color-text-muted: #cbd5e1;
+  --color-text-subtle: #94a3b8;
+
+  --color-primary: #3b82f6;
+  --color-primary-hover: #2563eb;
+  --color-primary-soft: rgba(59, 130, 246, 0.18);
+  --color-primary-text: #93c5fd;
+
+  --color-accent: #f97316;
+  --color-accent-hover: #fb923c;
+  --color-accent-soft: rgba(249, 115, 22, 0.18);
+  --color-accent-text: #fdba74;
+
+  --color-success: #4ade80;
+  --color-success-soft: rgba(74, 222, 128, 0.15);
+  --color-warning: #fbbf24;
+  --color-warning-soft: rgba(251, 191, 36, 0.15);
+  --color-danger: #f87171;
+  --color-danger-soft: rgba(248, 113, 113, 0.15);
+  --color-info: #2dd4bf;
+  --color-info-soft: rgba(45, 212, 191, 0.15);
+
+  --shadow-xs: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 14px 32px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 24px 54px rgba(0, 0, 0, 0.72);
+
+  color-scheme: dark;
+}

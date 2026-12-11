@@ -1,0 +1,284 @@
+[
+  {
+    "id": "currentStage",
+    "section": "1 · Academic Stage",
+    "prompt": "What is your current education stage right now?",
+    "options": [
+      {
+        "label": "Class 9–10 (Choosing stream / Polytechnic after 10th)",
+        "constraintKey": "stage",
+        "constraintValue": "After 10th",
+        "weights": { "engineering": 1, "medical": 1, "management": 1, "humanities": 1, "creative": 1 }
+      },
+      {
+        "label": "Class 11–12 / 12th Pass (Targeting UG admissions & entrance exams)",
+        "constraintKey": "stage",
+        "constraintValue": "After 12th",
+        "weights": { "engineering": 1, "medical": 1, "management": 1, "humanities": 1, "creative": 1 }
+      },
+      {
+        "label": "Polytechnic / ITI / Skill Track (Looking for early job or lateral B.Tech)",
+        "constraintKey": "stage",
+        "constraintValue": "After 10th",
+        "weights": { "engineering": 4, "medical": 0, "management": 1, "humanities": 0, "creative": 1 }
+      },
+      {
+        "label": "College / Graduate (Planning PG, UPSC/State PSC, GATE, CAT or jobs)",
+        "constraintKey": "stage",
+        "constraintValue": "Undergraduate",
+        "weights": { "engineering": 1, "medical": 1, "management": 2, "humanities": 2, "creative": 1 }
+      }
+    ]
+  },
+  {
+    "id": "subjectBackground",
+    "section": "2 · Subject Comfort",
+    "prompt": "Which subject group do you currently study or score best in?",
+    "options": [
+      {
+        "label": "Physics, Chemistry & Mathematics (PCM)",
+        "constraintKey": "background",
+        "constraintValue": "pcm",
+        "weights": { "engineering": 5, "medical": 0, "management": 2, "humanities": 0, "creative": 1 }
+      },
+      {
+        "label": "Physics, Chemistry & Biology (PCB)",
+        "constraintKey": "background",
+        "constraintValue": "pcb",
+        "weights": { "engineering": 0, "medical": 5, "management": 0, "humanities": 1, "creative": 0 }
+      },
+      {
+        "label": "PCMB (Both Maths & Biology)",
+        "constraintKey": "background",
+        "constraintValue": "pcmb",
+        "weights": { "engineering": 3, "medical": 3, "management": 1, "humanities": 0, "creative": 0 }
+      },
+      {
+        "label": "Commerce, Accountancy & Economics",
+        "constraintKey": "background",
+        "constraintValue": "commerce",
+        "weights": { "engineering": 0, "medical": 0, "management": 5, "humanities": 2, "creative": 0 }
+      },
+      {
+        "label": "Arts, History, Political Science or Languages",
+        "constraintKey": "background",
+        "constraintValue": "arts",
+        "weights": { "engineering": 0, "medical": 0, "management": 1, "humanities": 5, "creative": 3 }
+      }
+    ]
+  },
+  {
+    "id": "scenarioProblem",
+    "section": "3 · Real-World Scenario",
+    "prompt": "Your district faces a challenge. Which role would you naturally volunteer for?",
+    "options": [
+      {
+        "label": "Build an app, solar micro-grid, or water-sensor system to fix infrastructure",
+        "weights": { "engineering": 5, "medical": 0, "management": 1, "humanities": 0, "creative": 1 }
+      },
+      {
+        "label": "Run a community health camp, lab testing, or emergency patient triage",
+        "weights": { "engineering": 0, "medical": 5, "management": 0, "humanities": 1, "creative": 0 }
+      },
+      {
+        "label": "Manage the budget, coordinate vendors, and organize supply logistics",
+        "weights": { "engineering": 1, "medical": 0, "management": 5, "humanities": 1, "creative": 0 }
+      },
+      {
+        "label": "Investigate policy gaps, draft legal awareness notices, or lead public outreach",
+        "weights": { "engineering": 0, "medical": 0, "management": 2, "humanities": 5, "creative": 1 }
+      },
+      {
+        "label": "Design clear multilingual posters, short videos, and easy mobile guides",
+        "weights": { "engineering": 1, "medical": 0, "management": 1, "humanities": 2, "creative": 5 }
+      }
+    ]
+  },
+  {
+    "id": "dailyWork",
+    "section": "4 · Work Style",
+    "prompt": "On a typical workday 5 years from now, what would energize you most?",
+    "options": [
+      {
+        "label": "Writing code, analyzing data, or engineering machines & circuits",
+        "weights": { "engineering": 5, "medical": 0, "management": 1, "humanities": 0, "creative": 1 }
+      },
+      {
+        "label": "Diagnosing patients, hospital rounds, or clinical pharmacy & research",
+        "weights": { "engineering": 0, "medical": 5, "management": 0, "humanities": 1, "creative": 0 }
+      },
+      {
+        "label": "Leading a business team, auditing accounts, or growing a startup",
+        "weights": { "engineering": 0, "medical": 0, "management": 5, "humanities": 1, "creative": 1 }
+      },
+      {
+        "label": "Serving in civil administration (IAS/KAS/BPSC/JPSC), law courts, or teaching",
+        "weights": { "engineering": 0, "medical": 0, "management": 1, "humanities": 5, "creative": 0 }
+      },
+      {
+        "label": "Designing digital products (UI/UX), filmmaking, journalism, or architecture",
+        "weights": { "engineering": 1, "medical": 0, "management": 1, "humanities": 2, "creative": 5 }
+      }
+    ]
+  },
+  {
+    "id": "strongestSkill",
+    "section": "5 · Natural Strengths",
+    "prompt": "Which skill comes easiest to you without forcing it?",
+    "options": [
+      {
+        "label": "Breaking down tricky math, logic puzzles, or technical repairs",
+        "weights": { "engineering": 5, "medical": 1, "management": 2, "humanities": 0, "creative": 1 }
+      },
+      {
+        "label": "Remembering biological systems, staying calm under pressure, helping people",
+        "weights": { "engineering": 0, "medical": 5, "management": 0, "humanities": 2, "creative": 0 }
+      },
+      {
+        "label": "Calculating profit/loss, negotiating, and persuading people",
+        "weights": { "engineering": 0, "medical": 0, "management": 5, "humanities": 2, "creative": 1 }
+      },
+      {
+        "label": "Reading long texts, debating current affairs, and clear writing",
+        "weights": { "engineering": 0, "medical": 0, "management": 2, "humanities": 5, "creative": 2 }
+      },
+      {
+        "label": "Sketching, editing media, visual aesthetics, and storytelling",
+        "weights": { "engineering": 1, "medical": 0, "management": 1, "humanities": 1, "creative": 5 }
+      }
+    ]
+  },
+  {
+    "id": "budgetReality",
+    "section": "6 · Financial Reality",
+    "prompt": "What annual college fee budget works realistically for your family?",
+    "options": [
+      {
+        "label": "Under ₹25,000 / yr — Govt colleges & scholarships only",
+        "constraintKey": "budget",
+        "constraintValue": "govt-low",
+        "weights": { "engineering": 1, "medical": 1, "management": 1, "humanities": 2, "creative": 1 }
+      },
+      {
+        "label": "₹25,000 – ₹1,50,000 / yr — State/Central NIT/Govt colleges",
+        "constraintKey": "budget",
+        "constraintValue": "moderate",
+        "weights": { "engineering": 2, "medical": 2, "management": 2, "humanities": 1, "creative": 1 }
+      },
+      {
+        "label": "Need Student Credit Card / PMSSS / Education Loan support",
+        "constraintKey": "budget",
+        "constraintValue": "loan-aid",
+        "weights": { "engineering": 2, "medical": 2, "management": 2, "humanities": 1, "creative": 1 }
+      },
+      {
+        "label": "Flexible (₹1.5 Lakh+ / yr) for premier or private institutes",
+        "constraintKey": "budget",
+        "constraintValue": "flexible",
+        "weights": { "engineering": 2, "medical": 2, "management": 2, "humanities": 1, "creative": 2 }
+      }
+    ]
+  },
+  {
+    "id": "mobilityPreference",
+    "section": "7 · Location & Hostel",
+    "prompt": "How far are you comfortable relocating for college?",
+    "options": [
+      {
+        "label": "Stay in my home city / district (day scholar, no hostel needed)",
+        "constraintKey": "mobility",
+        "constraintValue": "local",
+        "weights": { "engineering": 1, "medical": 1, "management": 1, "humanities": 2, "creative": 1 }
+      },
+      {
+        "label": "Anywhere inside my state (Hostel / PG in Jammu, Kashmir, Bihar, or Jharkhand)",
+        "constraintKey": "mobility",
+        "constraintValue": "state-hostel",
+        "weights": { "engineering": 2, "medical": 2, "management": 2, "humanities": 1, "creative": 1 }
+      },
+      {
+        "label": "Ready to move anywhere in India (JoSAA / MCC / PMSSS / CLAT)",
+        "constraintKey": "mobility",
+        "constraintValue": "national",
+        "weights": { "engineering": 2, "medical": 2, "management": 2, "humanities": 2, "creative": 2 }
+      }
+    ]
+  },
+  {
+    "id": "timelineGoal",
+    "section": "8 · Earning Timeline",
+    "prompt": "When do you need to start earning independently?",
+    "options": [
+      {
+        "label": "Within 1–3 years (Polytechnic, ITI, Nursing, BCA, or skill placement)",
+        "constraintKey": "timeline",
+        "constraintValue": "early-job",
+        "weights": { "engineering": 3, "medical": 2, "management": 2, "humanities": 0, "creative": 2 }
+      },
+      {
+        "label": "After a 3–4 year Bachelor's degree (B.Tech, BBA, B.Com, B.Sc, B.Des)",
+        "constraintKey": "timeline",
+        "constraintValue": "bachelors",
+        "weights": { "engineering": 4, "medical": 1, "management": 4, "humanities": 2, "creative": 4 }
+      },
+      {
+        "label": "Willing to invest 5–7 years for Medicine, Law, CA, or Civil Services",
+        "constraintKey": "timeline",
+        "constraintValue": "long-track",
+        "weights": { "engineering": 1, "medical": 5, "management": 3, "humanities": 5, "creative": 1 }
+      }
+    ]
+  },
+  {
+    "id": "examConfidence",
+    "section": "9 · Entrance Strategy",
+    "prompt": "Which admission route feels most realistic for your current preparation?",
+    "options": [
+      {
+        "label": "National competitive exams (JEE Main/Adv, NEET UG, CAT, CLAT)",
+        "constraintKey": "examTrack",
+        "constraintValue": "national-cet",
+        "weights": { "engineering": 3, "medical": 3, "management": 3, "humanities": 2, "creative": 1 }
+      },
+      {
+        "label": "State CET / CUET / University entrance (JKBOPEE, BCECEB, JCECEB, CUET)",
+        "constraintKey": "examTrack",
+        "constraintValue": "state-cet",
+        "weights": { "engineering": 2, "medical": 2, "management": 2, "humanities": 3, "creative": 2 }
+      },
+      {
+        "label": "10th / 12th Board Merit or Portfolio / Skill-based admission (no heavy entrance)",
+        "constraintKey": "examTrack",
+        "constraintValue": "merit-skill",
+        "weights": { "engineering": 2, "medical": 1, "management": 2, "humanities": 2, "creative": 4 }
+      }
+    ]
+  },
+  {
+    "id": "careerPriority",
+    "section": "10 · Long-Term Priority",
+    "prompt": "What matters most to you in your future career?",
+    "options": [
+      {
+        "label": "High tech salary, building products, and remote/global opportunities",
+        "weights": { "engineering": 5, "medical": 0, "management": 2, "humanities": 0, "creative": 3 }
+      },
+      {
+        "label": "Social respect, saving lives, and stable healthcare demand",
+        "weights": { "engineering": 0, "medical": 5, "management": 0, "humanities": 1, "creative": 0 }
+      },
+      {
+        "label": "Financial growth, entrepreneurship, or banking & corporate leadership",
+        "weights": { "engineering": 1, "medical": 0, "management": 5, "humanities": 1, "creative": 1 }
+      },
+      {
+        "label": "Job security, public service authority, and community impact",
+        "weights": { "engineering": 1, "medical": 2, "management": 1, "humanities": 5, "creative": 0 }
+      },
+      {
+        "label": "Creative freedom, portfolio recognition, and media/design impact",
+        "weights": { "engineering": 0, "medical": 0, "management": 1, "humanities": 1, "creative": 5 }
+      }
+    ]
+  }
+]

@@ -1,0 +1,118 @@
+[
+  {
+    "code": "jk",
+    "name": "Jammu & Kashmir",
+    "shortName": "J&K",
+    "heroTitle": "Career Connect — Jammu & Kashmir",
+    "heroTagline": "Jammu, Kashmir & Ladakh Student Career & Admissions Portal",
+    "board": "JKBOSE / CBSE",
+    "regions": [
+      "Jammu",
+      "Kashmir",
+      "Ladakh"
+    ],
+    "featuredCollegeIds": [
+      "indian-institute-of-technology-iit-jammu",
+      "indian-institute-of-management-iim-jammu",
+      "all-india-institute-of-medical-sciences-aiims-vijaypur-jammu",
+      "national-institute-of-technology-nit-srinagar",
+      "sher-i-kashmir-institute-of-medical-sciences-skims-srinagar",
+      "shri-mata-vaishno-devi-university"
+    ],
+    "counsellingPortals": [
+      {
+        "name": "JKBOPEE Counselling",
+        "url": "https://www.jkbopee.gov.in",
+        "role": "JKCET Engineering, NEET State Quota, Nursing & Polytechnic"
+      },
+      {
+        "name": "PMSSS (AICTE J&K)",
+        "url": "https://aicte-india.org/schemes/students-development-schemes/PM-Special-Scholarship-Scheme",
+        "role": "UG Scholarships for J&K & Ladakh Students"
+      },
+      {
+        "name": "J&K Higher Education",
+        "url": "https://jkhighereducation.nic.in",
+        "role": "Government Degree College Admissions"
+      }
+    ]
+  },
+  {
+    "code": "br",
+    "name": "Bihar",
+    "shortName": "Bihar",
+    "heroTitle": "Career Connect — Bihar",
+    "heroTagline": "Patna, Gaya, Muzaffarpur, Bhagalpur & All-Bihar Student Portal",
+    "board": "BSEB / CBSE",
+    "regions": [
+      "Patna & Magadh",
+      "Tirhut & Mithila",
+      "Bhagalpur & Seemanchal",
+      "Bhojpur & Saran"
+    ],
+    "featuredCollegeIds": [
+      "indian-institute-of-technology-iit-patna",
+      "national-institute-of-technology-nit-patna",
+      "all-india-institute-of-medical-sciences-aiims-patna",
+      "indian-institute-of-management-iim-bodh-gaya",
+      "patna-medical-college-and-hospital-pmch",
+      "chanakya-national-law-university-patna"
+    ],
+    "counsellingPortals": [
+      {
+        "name": "BCECEB (UGEAC / DCECE)",
+        "url": "https://bceceboard.bihar.gov.in",
+        "role": "Bihar B.Tech (UGEAC), Medical, Polytechnic (DCECE) & ITI"
+      },
+      {
+        "name": "Bihar Student Credit Card (7 Nischay)",
+        "url": "https://www.7nishchay-yuvaupmission.bihar.gov.in",
+        "role": "Up to ₹4 Lakh Collateral-Free Loan, KYP & Youth Allowance"
+      },
+      {
+        "name": "Bihar Post Matric Scholarship",
+        "url": "https://pmsonline.bihar.gov.in",
+        "role": "BC / EBC / SC / ST Post-Matric Financial Aid"
+      }
+    ]
+  },
+  {
+    "code": "jh",
+    "name": "Jharkhand",
+    "shortName": "Jharkhand",
+    "heroTitle": "Career Connect — Jharkhand",
+    "heroTagline": "Ranchi, Dhanbad, Jamshedpur, Bokaro & Deoghar Student Portal",
+    "board": "JAC / CBSE",
+    "regions": [
+      "Ranchi & South Chotanagpur",
+      "Dhanbad & North Chotanagpur",
+      "Jamshedpur & Kolhan",
+      "Santhal Pargana & Palamu"
+    ],
+    "featuredCollegeIds": [
+      "indian-institute-of-technology-ism-dhanbad",
+      "national-institute-of-technology-nit-jamshedpur",
+      "indian-institute-of-management-iim-ranchi",
+      "birla-institute-of-technology-bit-mesra",
+      "all-india-institute-of-medical-sciences-aiims-deoghar",
+      "rajendra-institute-of-medical-sciences-rims-ranchi"
+    ],
+    "counsellingPortals": [
+      {
+        "name": "JCECEB Counselling",
+        "url": "https://jceceb.jharkhand.gov.in",
+        "role": "Jharkhand Engineering, NEET State Quota, Polytechnic & B.Ed"
+      },
+      {
+        "name": "Guruji Student Credit Card",
+        "url": "https://gscc.jharkhand.gov.in",
+        "role": "Up to ₹15 Lakh Collateral-Free Loan @ 4% Simple Interest"
+      },
+      {
+        "name": "e-Kalyan Jharkhand",
+        "url": "https://ekalyan.cgg.gov.in",
+        "role": "SC / ST / BC Pre-Matric & Post-Matric Scholarships"
+      }
+    ]
+  }
+]

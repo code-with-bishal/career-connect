@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard — Career Connect</title>
+  <script src="../js/core/theme.js"></script>
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages/dashboard.css">
+</head>
+<body>
+  <header id="app-navbar"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Student Profile &amp; Dashboard</h1>
+        <p>View and update your student profile, shortlisted colleges, aptitude test history, roadmap milestones, and document readiness.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="auth-view" class="card auth-wrapper hidden">
+          <div class="auth-tabs" role="tablist">
+            <button id="tab-login" type="button" class="auth-tab active" role="tab" aria-selected="true">Login</button>
+            <button id="tab-register" type="button" class="auth-tab" role="tab" aria-selected="false">Sign Up</button>
+          </div>
+
+          <form id="login-form" class="auth-form">
+            <div class="form-group">
+              <label for="login-email" class="form-label">Email</label>
+              <input id="login-email" type="email" class="form-control" required placeholder="student@example.com">
+            </div>
+            <div class="form-group">
+              <label for="login-password" class="form-label">Password</label>
+              <input id="login-password" type="password" class="form-control" required minlength="6" placeholder="Enter password">
+            </div>
+            <button type="submit" class="btn btn-accent">Login to Dashboard</button>
+          </form>
+
+          <form id="register-form" class="auth-form hidden">
+            <div class="form-group">
+              <label for="reg-name" class="form-label">Full Name</label>
+              <input id="reg-name" type="text" class="form-control" required minlength="2" placeholder="Aarav Sharma">
+            </div>
+            <div class="form-group">
+              <label for="reg-email" class="form-label">Email</label>
+              <input id="reg-email" type="email" class="form-control" required placeholder="student@example.com">
+            </div>
+            <div class="form-group">
+              <label for="reg-password" class="form-label">Password</label>
+              <input id="reg-password" type="password" class="form-control" required minlength="6" placeholder="At least 6 characters">
+            </div>
+            <button type="submit" class="btn btn-accent">Create Account</button>
+          </form>
+
+          <div style="margin-top:var(--space-5); padding-top:var(--space-4); border-top:1px solid var(--color-border); text-align:center;">
+            <p class="muted" style="font-size:var(--text-xs); margin-bottom:var(--space-3);">Want to explore without signing up?</p>
+            <button id="guest-mode-btn" type="button" class="btn btn-outline" style="width:100%;">Continue as Guest</button>
+          </div>
+        </div>
+
+        <div id="dashboard-view" class="hidden">
+          <div class="card dashboard-banner">
+            <div class="banner-identity">
+              <div id="profile-avatar" class="profile-avatar" aria-hidden="true">S</div>
+              <div>
+                <span id="account-badge" class="badge badge-primary">Student Account</span>
+                <h2 id="welcome-heading" style="margin-top:var(--space-2);">Welcome!</h2>
+                <p id="welcome-subtitle" class="muted"></p>
+              </div>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:var(--space-2);">
+              <button id="toggle-edit-profile-btn" type="button" class="btn btn-outline btn-sm">Edit Profile</button>
+              <button id="print-report-btn" type="button" class="btn btn-outline btn-sm">Print / Save PDF</button>
+              <a href="test.html" class="btn btn-primary btn-sm">Retake Career Test</a>
+              <button id="logout-btn" type="button" class="btn btn-outline btn-sm">Logout</button>
+            </div>
+          </div>
+
+          <section class="card card-body profile-panel" aria-labelledby="profile-heading">
+            <div class="section-header" style="margin-bottom:var(--space-4);">
+              <div>
+                <h2 id="profile-heading">Student Profile Details</h2>
+                <p class="muted" style="font-size:var(--text-sm);">Keep your academic stage, stream, state, and contact details updated for personalized guidance.</p>
+              </div>
+              <button id="edit-profile-btn" type="button" class="btn btn-primary btn-sm">Edit Details</button>
+            </div>
+
+            <div id="profile-view-grid" class="profile-details-grid"></div>
+            <form id="profile-edit-form" class="profile-edit-form hidden"></form>
+          </section>
+
+          <div class="dashboard-stats">
+            <div class="card stat-tile">
+              <span class="muted">Shortlisted Colleges</span>
+              <div id="stat-bookmarks" class="stat-value">0</div>
+            </div>
+            <div class="card stat-tile">
+              <span class="muted">Aptitude Tests Taken</span>
+              <div id="stat-tests" class="stat-value">0</div>
+            </div>
+            <div class="card stat-tile">
+              <span class="muted">Roadmap Milestones</span>
+              <div id="stat-milestones" class="stat-value">0</div>
+            </div>
+            <div class="card stat-tile">
+              <span class="muted">Documents Ready</span>
+              <div id="stat-docs" class="stat-value">0/7</div>
+            </div>
+          </div>
+
+          <section style="margin-bottom:var(--space-8);">
+            <div class="section-header">
+              <h2>Shortlisted Colleges</h2>
+              <a href="colleges.html" class="btn btn-outline btn-sm">Browse Directory</a>
+            </div>
+            <div id="saved-colleges-grid" class="grid grid-3"></div>
+          </section>
+
+          <section style="margin-bottom:var(--space-8);">
+            <div class="section-header">
+              <h2>Aptitude Test History</h2>
+              <a href="test.html" class="btn btn-outline btn-sm">Take New Test</a>
+            </div>
+            <div id="test-history-list" class="history-list"></div>
+          </section>
+
+          <section style="margin-bottom:var(--space-8);">
+            <div class="section-header">
+              <h2>Active Roadmap Progress</h2>
+              <a href="roadmap.html" class="btn btn-outline btn-sm">Open Roadmaps</a>
+            </div>
+            <div id="roadmap-summary-list" class="history-list"></div>
+          </section>
+
+          <section>
+            <div class="section-header">
+              <h2>Admission Document Readiness</h2>
+              <a href="scholarships.html#docs-heading" class="btn btn-outline btn-sm">Update Checklist</a>
+            </div>
+            <div id="docs-summary-card" class="card card-body"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="app-footer"></footer>
+  <script type="module" src="../js/pages/dashboard.js"></script>
+</body>
+</html>

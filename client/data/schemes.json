@@ -1,0 +1,869 @@
+[
+  {
+    "id": "pmsss-jk",
+    "name": "Prime Minister's Special Scholarship Scheme (PMSSS), J&K",
+    "authority": "Central Govt",
+    "providerType": "Central Government",
+    "provider": "AICTE - All India Council for Technical Education, Ministry of Education",
+    "category": "Scholarship",
+    "eligibility": "J&K & Ladakh domicile, passed 10+2 from J&K/Ladakh, family income below ₹8 lakh per annum.",
+    "benefits": "Academic fee up to ₹1.25 lakh/yr for professional courses (₹30,000 for general degree) + ₹1 lakh/yr maintenance allowance.",
+    "applicationMode": "Online (Between April and May)",
+    "officialUrl": "https://aicte-india.org/schemes/students-development-schemes/PM-Special-Scholarship-Scheme",
+    "description": "Scholarship for J&K students to pursue undergraduate studies in reputed institutions outside the UT.",
+    "stateScope": [
+      "jk"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": 8,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "post-matric-jk",
+    "name": "Post Matric Scholarship for SC/OBC/EBC/PC/DNT Students, J&K",
+    "authority": "J&K Govt",
+    "providerType": "State Government",
+    "provider": "Directorate of Social Welfare, Government of Jammu & Kashmir",
+    "category": "Scholarship",
+    "eligibility": "J&K domicile belonging to SC/OBC/EBC/PC/DNT categories with family income within prescribed category limits.",
+    "benefits": "Monthly maintenance allowance and full reimbursement of non-refundable institutional fees.",
+    "applicationMode": "Online via NSP / J&K Social Welfare (September – November)",
+    "officialUrl": "https://socialwelfare.jk.gov.in/",
+    "description": "Financial assistance for students from reserved categories pursuing post-matriculation studies.",
+    "stateScope": [
+      "jk"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": 2.5,
+      "targetCategories": [
+        "sc",
+        "st",
+        "obc",
+        "ebc"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "kei-hssp",
+    "name": "KEI High School Scholarship Program (HSSP)",
+    "authority": "J&K Govt",
+    "providerType": "Private / Non-Profit",
+    "provider": "Kashmir Education Initiative (KEI) with Iqbal Memorial Trust (IMT)",
+    "category": "Scholarship",
+    "eligibility": "Class 9 students in Kashmir with more than 75% marks and demonstrated financial need.",
+    "benefits": "Annual financial support for tuition, books, and high school educational expenses.",
+    "applicationMode": "Online / Offline Form (November – December)",
+    "officialUrl": "https://www.kashmirei.org/",
+    "description": "Merit-cum-means scholarship for high school students in J&K showing academic excellence.",
+    "stateScope": [
+      "jk"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": 3,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "kei-pgsp",
+    "name": "KEI Post Graduate Scholarship Program (PGSP)",
+    "authority": "J&K Govt",
+    "providerType": "Private / Non-Profit",
+    "provider": "Kashmir Education Initiative (KEI) with Iqbal Memorial Trust (IMT)",
+    "category": "Scholarship",
+    "eligibility": "Kashmiri origin students with >70% marks in graduation and annual family income below ₹3 lakh.",
+    "benefits": "Direct financial assistance for postgraduate degree expenses.",
+    "applicationMode": "Online (November – December)",
+    "officialUrl": "https://www.kashmirei.org/",
+    "description": "Scholarship supporting deserving postgraduate students from J&K pursuing higher education.",
+    "stateScope": [
+      "jk"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": 3,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "ccb-scholarship-jk",
+    "name": "Combined Counselling Board (CCB) Scholarship, J&K",
+    "authority": "J&K Govt",
+    "providerType": "State Government",
+    "provider": "Combined Counselling Board, J&K",
+    "category": "Scholarship",
+    "eligibility": "Students qualifying through CCB merit guidelines for technical, diploma, and degree seats.",
+    "benefits": "Tuition fee concession and educational financial support across participating colleges.",
+    "applicationMode": "Online Counselling (December – April)",
+    "officialUrl": "https://scholarships.gov.in/",
+    "description": "Scholarship assistance offered through the Combined Counselling Board admission process.",
+    "stateScope": [
+      "jk"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "cm-merit-scholarship",
+    "name": "Chief Minister's Merit Scholarship Scheme",
+    "authority": "J&K Govt",
+    "providerType": "State Government",
+    "provider": "Government of Jammu & Kashmir",
+    "category": "Scholarship",
+    "eligibility": "J&K domicile students securing top merit positions in JKBOSE 10+2 examinations.",
+    "benefits": "Merit-based financial reward and annual academic encouragement grant.",
+    "applicationMode": "Online / Institutional Verification (June – August)",
+    "officialUrl": "https://jkbose.jk.gov.in/",
+    "description": "Merit-based scholarship recognizing high achievers in 10+2 board examinations in J&K.",
+    "stateScope": [
+      "jk"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "minority-scholarship",
+    "name": "Minority Pre-Matric & Post-Matric Scholarship Scheme",
+    "authority": "Central Govt",
+    "providerType": "Central Government",
+    "provider": "Ministry of Minority Affairs, Government of India",
+    "category": "Scholarship",
+    "eligibility": "Students from notified minority communities with minimum 50% marks and family income below ₹2 lakh.",
+    "benefits": "Admission fee, tuition fee reimbursement, and monthly maintenance allowance.",
+    "applicationMode": "Online via National Scholarship Portal (August – October)",
+    "officialUrl": "https://scholarships.gov.in/",
+    "description": "Central financial assistance for students from minority communities at school and college levels.",
+    "stateScope": [
+      "all"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": 2,
+      "targetCategories": [
+        "minority"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "girls-education-jk",
+    "name": "Girls Education Support Scheme, J&K",
+    "authority": "J&K Govt",
+    "providerType": "State Government",
+    "provider": "Department of School Education, J&K",
+    "category": "Scholarship",
+    "eligibility": "Female students enrolled in government schools across remote and rural areas of J&K.",
+    "benefits": "Educational stipends, learning kits, and retention incentives.",
+    "applicationMode": "Through School / District Education Office (Year-round)",
+    "officialUrl": "https://schooleducation.jk.gov.in/",
+    "description": "Special state initiative to promote girls' enrollment and retention in remote J&K districts.",
+    "stateScope": [
+      "jk"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": true
+    }
+  },
+  {
+    "id": "swayam-courses",
+    "name": "SWAYAM Free Online Courses (NPTEL / UGC)",
+    "authority": "Central Govt",
+    "providerType": "Central Government",
+    "provider": "Ministry of Education, Government of India",
+    "category": "Skill Development",
+    "eligibility": "Class 9 students to post-graduates across Engineering, Science, Arts, Commerce, Management & Law.",
+    "benefits": "100% free video lectures, assignments, credit transfer options, and university-backed certificates.",
+    "applicationMode": "Online Self-Paced Registration (4–12 weeks)",
+    "officialUrl": "https://swayam.gov.in",
+    "description": "Free national MOOC platform taught by IIT, IIM, and Central University faculty.",
+    "stateScope": [
+      "all"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "google-digital-skills",
+    "name": "Google Digital Skills Training",
+    "authority": "Central Govt",
+    "providerType": "Industry Partner",
+    "provider": "Google (Grow with Google)",
+    "category": "Skill Development",
+    "eligibility": "Anyone with basic computer/internet literacy interested in Digital Marketing, AI Tools, or Data Analytics.",
+    "benefits": "Industry-recognized certificates, hands-on projects, and career readiness support.",
+    "applicationMode": "Online Self-Paced (2–6 hours per course)",
+    "officialUrl": "https://grow.google",
+    "description": "Free digital marketing, AI, data analytics, e-commerce, and business skills training.",
+    "stateScope": [
+      "all"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "pmkvy-skill-training",
+    "name": "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+    "authority": "Central Govt",
+    "providerType": "Central Government",
+    "provider": "Ministry of Skill Development & Entrepreneurship",
+    "category": "Skill Development",
+    "eligibility": "Age 15–45 years; school/college dropouts or unemployed youth seeking trade skills.",
+    "benefits": "Free training in Healthcare, IT, Automotive & Construction, ₹8,000 stipend support, NSDC certificate & placement aid.",
+    "applicationMode": "Online / Approved J&K Training Centers (3–12 months)",
+    "officialUrl": "https://www.skillindiadigital.gov.in/",
+    "description": "Flagship national skill certification scheme with placement assistance.",
+    "stateScope": [
+      "all"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "himayat-jk",
+    "name": "HIMAYAT — J&K Placement-Linked Skill Development",
+    "authority": "J&K Govt",
+    "providerType": "State Government",
+    "provider": "J&K State Rural Livelihoods Mission (JKSRLM)",
+    "category": "Skill Development",
+    "eligibility": "J&K domicile unemployed youth (no income restrictions).",
+    "benefits": "100% free residential/non-residential training in Hospitality, Retail, IT & Healthcare with 70% placement assurance and 1-year post-placement tracking.",
+    "applicationMode": "Online / District HIMAYAT Mobilization Camps (3–12 months)",
+    "officialUrl": "https://dsd.jk.gov.in/",
+    "description": "Placement-linked skill training exclusively designed for rural and urban youth of Jammu & Kashmir.",
+    "stateScope": [
+      "jk"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "microsoft-learn",
+    "name": "Microsoft Learn Cloud & AI Pathways",
+    "authority": "Central Govt",
+    "providerType": "Industry Partner",
+    "provider": "Microsoft Corporation",
+    "category": "Skill Development",
+    "eligibility": "Students and learners with basic computer skills.",
+    "benefits": "Free Azure Cloud, Power Platform, AI & Machine Learning interactive labs and badges.",
+    "applicationMode": "Online Self-Paced (1–8 hours per module)",
+    "officialUrl": "https://learn.microsoft.com",
+    "description": "Free technology training on cloud computing, AI, programming, and data science.",
+    "stateScope": [
+      "all"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "skill-india-digital",
+    "name": "Skill India Digital Hub (SIDH)",
+    "authority": "Central Govt",
+    "providerType": "Central Government",
+    "provider": "National Skill Development Corporation (NSDC)",
+    "category": "Skill Development",
+    "eligibility": "Age 14+ years with basic literacy.",
+    "benefits": "Free multi-sector courses (IT, Coding, AI, Healthcare, Agriculture), regional language support & NSDC certificates.",
+    "applicationMode": "Online / Mobile App (20–400 hours)",
+    "officialUrl": "https://www.skillindiadigital.gov.in",
+    "description": "Unified digital skilling ecosystem linking training, verified credentials, and job portals.",
+    "stateScope": [
+      "all"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "coursera-free",
+    "name": "Coursera Free University Courses",
+    "authority": "Central Govt",
+    "providerType": "Industry Partner",
+    "provider": "Coursera Inc. (Global University Partners)",
+    "category": "Skill Development",
+    "eligibility": "Anyone with internet access; financial aid available for verified certificates.",
+    "benefits": "University-level learning in CS, Business, Data Science, Psychology, and Languages.",
+    "applicationMode": "Online Audit / Financial Aid (4–12 weeks)",
+    "officialUrl": "https://www.coursera.org/courses?query=free",
+    "description": "Free academic and career-oriented courses from Stanford, Yale, Google, and IBM.",
+    "stateScope": [
+      "all"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "rail-kvy",
+    "name": "Rail Kaushal Vikas Yojana (RKVY)",
+    "authority": "Central Govt",
+    "providerType": "Central Government",
+    "provider": "Ministry of Railways, Government of India",
+    "category": "Skill Development",
+    "eligibility": "Class 10 pass, age 18–35 years, medically fit.",
+    "benefits": "Free 100-hour (18-day) hands-on workshop training in Electrician, Welder, Fitter, Machinist & Carpenter trades with Railways certificate.",
+    "applicationMode": "Online at RKVY Portal (Batch-wise)",
+    "officialUrl": "https://railkvy.indianrailways.gov.in",
+    "description": "Short-term intensive technical training at Railway Training Institutes.",
+    "stateScope": [
+      "all"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "hp-life",
+    "name": "HP LIFE Business & Entrepreneurship Skills",
+    "authority": "Central Govt",
+    "providerType": "Industry Partner",
+    "provider": "HP Foundation",
+    "category": "Skill Development",
+    "eligibility": "Aspiring entrepreneurs, students, and small business owners.",
+    "benefits": "Free certificates in Marketing, Finance, Business Planning, Leadership, and Digital Business in 8 languages.",
+    "applicationMode": "Online Self-Paced (2–4 hours per course)",
+    "officialUrl": "https://www.life-global.org",
+    "description": "Practical business and startup readiness modules for young entrepreneurs.",
+    "stateScope": [
+      "all"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "aicte-free-tech",
+    "name": "AICTE Free Emerging Technology Courses",
+    "authority": "Central Govt",
+    "providerType": "Central Government",
+    "provider": "All India Council for Technical Education (AICTE)",
+    "category": "Skill Development",
+    "eligibility": "Engineering, Polytechnic, and graduate students across India.",
+    "benefits": "Free project-based training and AICTE certificates in ML, Cybersecurity, Web Dev, Python, Blockchain & IoT.",
+    "applicationMode": "Online via AICTE Portal (40–120 hours)",
+    "officialUrl": "https://free.aicte-india.org",
+    "description": "Industry-aligned technical courses for engineering and computer science students.",
+    "stateScope": [
+      "all"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "futurelearn-free",
+    "name": "FutureLearn Free UK University Courses",
+    "authority": "Central Govt",
+    "providerType": "International",
+    "provider": "FutureLearn (UK Universities)",
+    "category": "Skill Development",
+    "eligibility": "Anyone with internet access.",
+    "benefits": "Flexible social-learning courses in Healthcare, Business, Technology, History, and Creative Arts.",
+    "applicationMode": "Online Self-Paced (3–8 weeks)",
+    "officialUrl": "https://www.futurelearn.com",
+    "description": "Free university-quality short courses from international academic institutions.",
+    "stateScope": [
+      "all"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "jk-iti-training",
+    "name": "J&K Directorate of Skill Development ITI Schemes",
+    "authority": "J&K Govt",
+    "providerType": "State Government",
+    "provider": "Directorate of Skill Development, J&K",
+    "category": "Skill Development",
+    "eligibility": "J&K domicile, age 14+ years, 8th/10th pass depending on trade.",
+    "benefits": "Free or nominal-fee vocational training (6 months – 2 years) in Electrician, Mechanic, Welding, Computer & Electronics with placement support.",
+    "applicationMode": "Online via JKDSD Portal (Annual Admission Cycle)",
+    "officialUrl": "https://dsd.jk.gov.in/",
+    "description": "Government Industrial Training Institute courses across all districts of J&K.",
+    "stateScope": [
+      "jk"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "pm-vidyalaxmi",
+    "name": "PM Vidyalaxmi Education Loan Scheme",
+    "authority": "Central Govt",
+    "providerType": "Central Government",
+    "provider": "Department of Higher Education, Government of India",
+    "category": "Education Loan",
+    "eligibility": "Indian citizen with merit-based admission to top 860 Quality Higher Educational Institutions (QHEIs); family income up to ₹8 lakh for 3% interest subvention.",
+    "benefits": "Collateral-free, guarantor-free loans with no upper cap; 75% credit guarantee up to ₹7.5 lakh and 3% interest subvention.",
+    "applicationMode": "Online via PM Vidyalaxmi Portal (Year-round)",
+    "officialUrl": "https://pmvidyalaxmi.co.in/",
+    "description": "Collateral-free education financing for students admitted to premier QHEIs including IITs, IIMs, AIIMS, and NITs.",
+    "interestRate": "Bank's RLLR + 0.50% (Floating)",
+    "maxAmount": "No upper limit",
+    "repaymentTenure": "15 years (excl. moratorium)",
+    "stateScope": [
+      "all"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": 8,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "csis-subsidy",
+    "name": "Central Sector Interest Subsidy Scheme (CSIS)",
+    "authority": "Central Govt",
+    "providerType": "Central Government",
+    "provider": "Ministry of Education, Government of India",
+    "category": "Education Loan",
+    "eligibility": "Indian citizen pursuing technical/professional courses with annual family income ≤ ₹4.5 lakh.",
+    "benefits": "100% interest subsidy during course duration plus 1-year moratorium period on loans up to ₹10 lakh.",
+    "applicationMode": "Through Lending Bank / Vidya Lakshmi (Year-round)",
+    "officialUrl": "https://scholarships.gov.in/",
+    "description": "Full moratorium interest relief for economically weaker section students.",
+    "interestRate": "0% during moratorium",
+    "maxAmount": "₹10 lakh (subsidy cap)",
+    "repaymentTenure": "As per bank norms",
+    "stateScope": [
+      "all"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": 4.5,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "jk-bank-education-loan",
+    "name": "J&K Bank Education Loan Scheme",
+    "authority": "J&K Govt",
+    "providerType": "State Government Bank",
+    "provider": "Jammu & Kashmir Bank Ltd.",
+    "category": "Education Loan",
+    "eligibility": "J&K resident aged 18–35 with merit-based admission in recognized Indian or overseas institutions.",
+    "benefits": "Financing up to ₹40 lakh, 0.5% interest concession for girl students, nil margin up to ₹4 lakh, and zero processing fee.",
+    "applicationMode": "J&K Bank Branch / Online (Year-round)",
+    "officialUrl": "https://www.jkbank.com/",
+    "description": "Flagship regional education financing tailored for students across Jammu & Kashmir.",
+    "interestRate": "RLLR + 1.50% to 2.75%",
+    "maxAmount": "₹40 lakh",
+    "repaymentTenure": "15 years (incl. moratorium)",
+    "stateScope": [
+      "jk"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "sbi-scholar-loan",
+    "name": "SBI Scholar Loan Scheme",
+    "authority": "Central Govt",
+    "providerType": "Central Government Bank",
+    "provider": "State Bank of India",
+    "category": "Education Loan",
+    "eligibility": "Students securing admission to select premier institutions (IIT Jammu, IIM Jammu, NIT Srinagar, AIIMS, etc.).",
+    "benefits": "100% course financing, zero processing fee, no collateral required up to ₹7.5 lakh (higher limits for Tier-1 institutes).",
+    "applicationMode": "Online via SBI / Vidya Lakshmi (Year-round)",
+    "officialUrl": "https://sbi.co.in/web/student-loans",
+    "description": "Preferential low-interest student loan scheme for premier national institutions.",
+    "interestRate": "Competitive institutional rates",
+    "maxAmount": "As per course requirement",
+    "repaymentTenure": "15 years",
+    "stateScope": [
+      "all"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "vidya-lakshmi-portal",
+    "name": "Vidya Lakshmi Multi-Bank Education Loan",
+    "authority": "Central Govt",
+    "providerType": "Multiple Banks",
+    "provider": "39+ Banks via Vidya Lakshmi Portal",
+    "category": "Education Loan",
+    "eligibility": "Indian students admitted to recognized degree/diploma programs as per individual bank norms.",
+    "benefits": "Single-window form to apply to 3 banks simultaneously, compare interest offers, and track status.",
+    "applicationMode": "Online Common Education Loan Form (Year-round)",
+    "officialUrl": "https://www.vidyalakshmi.co.in/",
+    "description": "Centralized portal connecting students with 39+ public and private banks.",
+    "interestRate": "9% – 15% (varies by bank)",
+    "maxAmount": "Varies by bank",
+    "repaymentTenure": "Up to 15 years",
+    "stateScope": [
+      "all"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "jk-grameen-bank-loan",
+    "name": "J&K Grameen Bank Education Loan",
+    "authority": "J&K Govt",
+    "providerType": "Regional Rural Bank",
+    "provider": "Jammu & Kashmir Grameen Bank",
+    "category": "Education Loan",
+    "eligibility": "J&K rural residents within operational areas with merit-based admission in technical/professional courses.",
+    "benefits": "Up to ₹20 lakh loan, nil margin up to ₹4 lakh, and rural-focused flexible repayment.",
+    "applicationMode": "Nearest JKGB Branch (Year-round)",
+    "officialUrl": "https://www.jkgrameen.bank.in/",
+    "description": "Accessible educational credit for rural students across Jammu & Kashmir.",
+    "interestRate": "Competitive RRB norms",
+    "maxAmount": "₹20 lakh",
+    "repaymentTenure": "15 years",
+    "stateScope": [
+      "jk"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "ambedkar-interest-subsidy",
+    "name": "Dr. Ambedkar Central Sector Interest Subsidy Scheme",
+    "authority": "Central Govt",
+    "providerType": "Central Government",
+    "provider": "Ministry of Social Justice & Empowerment",
+    "category": "Education Loan",
+    "eligibility": "SC / OBC students pursuing approved Master's, M.Phil, or Ph.D. studies abroad within prescribed income limits.",
+    "benefits": "100% interest subsidy during the moratorium period on overseas education loans.",
+    "applicationMode": "Online / Bank Submission (Year-round)",
+    "officialUrl": "https://scholarships.gov.in/",
+    "description": "Interest subsidy support enabling SC/OBC scholars to pursue higher degrees overseas.",
+    "interestRate": "Subsidized during moratorium",
+    "maxAmount": "As per course requirement",
+    "repaymentTenure": "As per bank norms",
+    "stateScope": [
+      "all"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": 8,
+      "targetCategories": [
+        "sc",
+        "obc"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "skill-development-loan",
+    "name": "Skill Development Loan Scheme (IBA Model)",
+    "authority": "Central Govt",
+    "providerType": "Central Government",
+    "provider": "Public Sector Banks & NSDC / Govt. of India",
+    "category": "Education Loan",
+    "eligibility": "Age 18–45 years enrolled in NSQF-aligned skill development or ITI/polytechnic vocational courses.",
+    "benefits": "Loans from ₹5,000 up to ₹1.5 lakh with zero margin money and concessional interest rates.",
+    "applicationMode": "Bank Branch / Skill Mission J&K (Year-round)",
+    "officialUrl": "https://dsd.jk.gov.in/",
+    "description": "Collateral-free micro-education financing for short-term vocational and job-oriented courses.",
+    "interestRate": "Concessional base rate",
+    "maxAmount": "₹1.5 lakh",
+    "repaymentTenure": "5–7 years",
+    "stateScope": [
+      "all"
+    ],
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "bihar-student-credit-card",
+    "name": "Bihar Student Credit Card Scheme (BSCC — 7 Nischay)",
+    "authority": "Bihar Govt",
+    "stateScope": [
+      "br"
+    ],
+    "providerType": "State Government",
+    "provider": "Education Department & DRCC, Government of Bihar",
+    "category": "Education Loan",
+    "eligibility": "Bihar resident, passed 12th from recognized school, age ≤ 25 years (30 for PG), admitted to NAAC/NBA/NIRF/AICTE approved institution.",
+    "benefits": "Collateral-free education loan up to ₹4 Lakh at 4% simple interest (1% for girls, PwD, and transgender students); repayment starts 1 year after course completion.",
+    "applicationMode": "Online via 7 Nischay Portal + DRCC Document Verification",
+    "officialUrl": "https://www.7nishchay-yuvaupmission.bihar.gov.in",
+    "description": "Flagship collateral-free student credit card enabling Bihar youth to finance B.Tech, MBBS, Polytechnic, BA/B.Sc, and MBA degrees.",
+    "interestRate": "4% simple (1% for girls/PwD)",
+    "maxAmount": "₹4 lakh",
+    "repaymentTenure": "Up to 7 years (after 1-yr moratorium)",
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "bihar-post-matric-scholarship",
+    "name": "Bihar Post Matric Scholarship (BC / EBC / SC / ST)",
+    "authority": "Bihar Govt",
+    "stateScope": [
+      "br"
+    ],
+    "providerType": "State Government",
+    "provider": "Education Department, Government of Bihar",
+    "category": "Scholarship",
+    "eligibility": "Bihar domicile belonging to BC, EBC, SC, or ST category; family income ≤ ₹3 lakh (BC/EBC) or prescribed SC/ST limits; pursuing post-matric degree/diploma.",
+    "benefits": "Full academic fee reimbursement plus annual maintenance allowance directly to Aadhaar-seeded bank account.",
+    "applicationMode": "Online via PMS Online Bihar Portal",
+    "officialUrl": "https://pmsonline.bihar.gov.in",
+    "description": "State-funded post-matric scholarship covering Intermediate, Graduation, Polytechnic, Engineering, and Medical students of Bihar.",
+    "eligibilityRules": {
+      "maxIncomeLakhs": 3,
+      "targetCategories": [
+        "sc",
+        "st",
+        "obc",
+        "ebc"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "bihar-kanya-utthan-yojana",
+    "name": "Mukhyamantri Kanya Utthan Yojana (10+2 & Graduation)",
+    "authority": "Bihar Govt",
+    "stateScope": [
+      "br"
+    ],
+    "providerType": "State Government",
+    "provider": "Department of Education & Social Welfare, Bihar",
+    "category": "Scholarship",
+    "eligibility": "Unmarried female domicile students passing Bihar Board (BSEB) Class 12 or graduating from a recognized university in Bihar.",
+    "benefits": "₹25,000 one-time incentive on passing Class 12 and ₹50,000 upon completing Graduation.",
+    "applicationMode": "Online via Medhasoft Bihar Portal",
+    "officialUrl": "https://medhasoft.bihar.gov.in",
+    "description": "Direct financial empowerment grant supporting girls across Bihar to complete higher secondary and university degrees.",
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": true
+    }
+  },
+  {
+    "id": "bihar-kyp-swayam-bhatta",
+    "name": "Kushal Yuva Program (KYP) & Swayam Sahayata Bhatta",
+    "authority": "Bihar Govt",
+    "stateScope": [
+      "br"
+    ],
+    "providerType": "State Government",
+    "provider": "Bihar Skill Development Mission (BSDM)",
+    "category": "Skill Development",
+    "eligibility": "Bihar domicile youth aged 15–28 years (10th/12th pass for KYP; 20–25 yrs unemployed 12th pass for ₹1,000/mo Bhatta up to 2 years).",
+    "benefits": "Free 240-hour training in IT Literacy, Communication Skills & Soft Skills at block centers + optional ₹1,000/month job-seeker allowance.",
+    "applicationMode": "Online via 7 Nischay Portal + DRCC Verification",
+    "officialUrl": "https://www.7nishchay-yuvaupmission.bihar.gov.in",
+    "description": "Block-level digital literacy, English/Hindi communication, and employability program across all 38 districts of Bihar.",
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "jharkhand-guruji-student-credit-card",
+    "name": "Guruji Student Credit Card Scheme (GSCCS), Jharkhand",
+    "authority": "Jharkhand Govt",
+    "stateScope": [
+      "jh"
+    ],
+    "providerType": "State Government",
+    "provider": "Department of Higher & Technical Education, Jharkhand",
+    "category": "Education Loan",
+    "eligibility": "Jharkhand resident having passed 10th/12th from a Jharkhand school, age ≤ 40 years, admitted to NIRF/NAAC/national/recognized Diploma, UG, PG or Ph.D. institution.",
+    "benefits": "Collateral-free loan up to ₹15 Lakh at 4% simple interest; zero processing fee; moratorium during course + 1 year; repayment up to 15 years.",
+    "applicationMode": "Online via GSCC Jharkhand Portal",
+    "officialUrl": "https://gscc.jharkhand.gov.in",
+    "description": "High-limit collateral-free student credit card empowering Jharkhand students for IITs, NITs, Medical, Law, Management, and Diploma studies.",
+    "interestRate": "4% simple interest",
+    "maxAmount": "₹15 lakh",
+    "repaymentTenure": "15 years (incl. course + 1-yr moratorium)",
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "jharkhand-ekalyan-scholarship",
+    "name": "e-Kalyan Jharkhand Post-Matric Scholarship (SC / ST / BC)",
+    "authority": "Jharkhand Govt",
+    "stateScope": [
+      "jh"
+    ],
+    "providerType": "State Government",
+    "provider": "Dept. of ST, SC, Minority & Backward Class Welfare, Jharkhand",
+    "category": "Scholarship",
+    "eligibility": "Jharkhand domicile belonging to ST, SC, or BC category studying inside or outside Jharkhand; family income ≤ ₹2.5 lakh (SC/ST) or ₹2.5 lakh (BC).",
+    "benefits": "Tuition fee reimbursement and maintenance stipend transferred directly via DBT.",
+    "applicationMode": "Online via e-Kalyan Portal",
+    "officialUrl": "https://ekalyan.cgg.gov.in",
+    "description": "Primary state scholarship portal supporting tribal, SC, and backward class students of Jharkhand across India.",
+    "eligibilityRules": {
+      "maxIncomeLakhs": 2.5,
+      "targetCategories": [
+        "sc",
+        "st",
+        "obc"
+      ],
+      "girlOnly": false
+    }
+  },
+  {
+    "id": "jharkhand-manki-munda-scholarship",
+    "name": "Manki Munda Scholarship Scheme (Technical Girls, Jharkhand)",
+    "authority": "Jharkhand Govt",
+    "stateScope": [
+      "jh"
+    ],
+    "providerType": "State Government",
+    "provider": "Department of Higher & Technical Education, Jharkhand",
+    "category": "Scholarship",
+    "eligibility": "Female students of Jharkhand enrolled in Polytechnic Diploma or B.Tech/B.E. courses in AICTE-approved institutes.",
+    "benefits": "₹15,000 per year for Polytechnic Diploma students and ₹30,000 per year for B.Tech/B.E. girl students.",
+    "applicationMode": "Online via Jharkhand Higher & Technical Education / Institute Verification",
+    "officialUrl": "https://jceceb.jharkhand.gov.in",
+    "description": "Targeted technical education scholarship boosting women participation in Engineering & Polytechnic streams in Jharkhand.",
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": true
+    }
+  },
+  {
+    "id": "jharkhand-birsa-mukhyamantri-sarathi",
+    "name": "Mukhyamantri Sarathi Yojana (BIRSA Skill Training), Jharkhand",
+    "authority": "Jharkhand Govt",
+    "stateScope": [
+      "jh"
+    ],
+    "providerType": "State Government",
+    "provider": "Jharkhand Skill Development Mission Society (JSDMS)",
+    "category": "Skill Development",
+    "eligibility": "Jharkhand youth aged 18–35 years (up to 50 for reserved categories) seeking placement-linked block-level skilling.",
+    "benefits": "100% free skill training at block BIRSA centers, travel allowance up to ₹1,000/mo, and ₹1,000–₹1,500/mo employment incentive if unplaced within 3 months.",
+    "applicationMode": "Online / Block BIRSA Skill Centers",
+    "officialUrl": "https://www.skillindiadigital.gov.in",
+    "description": "Block-level free vocational skilling and placement assurance initiative across all 24 districts of Jharkhand.",
+    "eligibilityRules": {
+      "maxIncomeLakhs": null,
+      "targetCategories": [
+        "all"
+      ],
+      "girlOnly": false
+    }
+  }
+]

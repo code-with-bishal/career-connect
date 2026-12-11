@@ -1,0 +1,548 @@
+[
+  {
+    "id": "after-10th-science-engineering",
+    "title": "Science (PCM) → Engineering & Tech Track",
+    "stream": "Engineering",
+    "stage": "After 10th",
+    "summary": "Choose Physics, Chemistry & Mathematics in Class 11–12 and prepare for national/state engineering admissions.",
+    "duration": "2 Years (10+2) + 4 Years (B.Tech / B.E.)",
+    "milestones": [
+      {
+        "id": "m-10-eng-1",
+        "title": "Enroll in Class 11–12 PCM Stream",
+        "description": "Build strong foundations in Algebra, Calculus, Mechanics, and Computer Science under JKBOSE, BSEB (Bihar), JAC (Jharkhand), or CBSE.",
+        "exams": [
+          "JKBOSE / BSEB / JAC Class 12",
+          "CBSE Class 12"
+        ],
+        "skills": [
+          "Analytical Math",
+          "Physics Problem Solving",
+          "Basic Programming (Python/C++)"
+        ]
+      },
+      {
+        "id": "m-10-eng-2",
+        "title": "Target Engineering Entrance Exams",
+        "description": "Prepare systematically for JEE Main, JEE Advanced (IIT Jammu/Patna/ISM Dhanbad), and state counselling (JKCET, BCECEB UGEAC, JCECEB).",
+        "exams": [
+          "JEE Main",
+          "JEE Advanced",
+          "JKCET / BCECEB UGEAC / JCECEB"
+        ],
+        "skills": [
+          "Mock Test Strategy",
+          "Time Management",
+          "NCERT Mastery"
+        ]
+      },
+      {
+        "id": "m-10-eng-3",
+        "title": "Select Core or Emerging Engineering Branch",
+        "description": "Choose CSE (Software, AI, Data Science), Mechanical, Civil, Electrical, Electronics (VLSI), or Aerospace.",
+        "exams": [
+          "JoSAA Counselling",
+          "JKBOPEE / BCECEB / JCECEB"
+        ],
+        "skills": [
+          "CSE / AI",
+          "Mechanical & Robotics",
+          "Civil & Infrastructure",
+          "VLSI & Circuits"
+        ]
+      },
+      {
+        "id": "m-10-eng-4",
+        "title": "Graduate into Tech, Research or Core Careers",
+        "description": "Complete internships, apply for PMSSS, Bihar Student Credit Card (BSCC), or Guruji Student Credit Card (GSCC), and target placements or GATE.",
+        "exams": [
+          "GATE",
+          "Campus Placements"
+        ],
+        "skills": [
+          "Full-Stack Engineering",
+          "System Design",
+          "Data Analytics"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "after-10th-science-medical",
+    "title": "Science (PCB / PCMB) → Medical & Allied Health",
+    "stream": "Medical",
+    "stage": "After 10th",
+    "summary": "Opt for Physics, Chemistry & Biology after Class 10 to enter MBBS, BDS, B.Sc Nursing, Pharmacy, or Paramedical fields.",
+    "duration": "2 Years (10+2) + 3 to 5.5 Years",
+    "milestones": [
+      {
+        "id": "m-10-med-1",
+        "title": "Select PCB or PCMB in Class 11–12",
+        "description": "Focus deeply on NCERT Biology, Organic/Inorganic Chemistry, and Physics fundamentals.",
+        "exams": [
+          "JKBOSE / BSEB / JAC Class 12",
+          "CBSE Class 12"
+        ],
+        "skills": [
+          "Human Physiology",
+          "Biochemistry",
+          "Clinical Observation"
+        ]
+      },
+      {
+        "id": "m-10-med-2",
+        "title": "Appear for NEET UG & JKBOPEE Allied Tests",
+        "description": "Qualify NEET UG for AIIMS (Jammu/Patna/Deoghar), SKIMS, PMCH, RIMS & GMCs, or state CETs for Nursing, B.Pharm & Paramedical.",
+        "exams": [
+          "NEET UG",
+          "JKBOPEE / BCECEB / JCECEB CET"
+        ],
+        "skills": [
+          "Speed & Accuracy",
+          "NCERT Line-by-Line Revision"
+        ]
+      },
+      {
+        "id": "m-10-med-3",
+        "title": "Choose Degree Pathway",
+        "description": "Pursue MBBS (5.5 yrs), BDS (5 yrs), B.Sc Nursing (4 yrs), B.Pharm (4 yrs), BPT (4.5 yrs), or Paramedical Diplomas (2–3 yrs).",
+        "exams": [
+          "MCC All-India Counselling",
+          "JKBOPEE / BCECEB UGMAC / JCECEB"
+        ],
+        "skills": [
+          "Patient Care",
+          "Pharmacology",
+          "Lab Diagnostics",
+          "Physiotherapy"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "after-10th-polytechnic-vocational",
+    "title": "Diploma / Polytechnic & ITI Job-Oriented Track",
+    "stream": "Engineering",
+    "stage": "After 10th",
+    "summary": "Direct technical and vocational training after Class 10 for early employment or lateral entry into B.Tech.",
+    "duration": "1 to 3 Years",
+    "milestones": [
+      {
+        "id": "m-10-poly-1",
+        "title": "Choose Polytechnic Diploma or ITI Trade",
+        "description": "Apply to Govt. Polytechnics (3 yrs) or Govt. ITIs (1–2 yrs) in J&K, Bihar (DCECE), and Jharkhand (JCECEB PECE).",
+        "exams": [
+          "JKBOPEE PET",
+          "Bihar DCECE",
+          "Jharkhand JCECEB PECE"
+        ],
+        "skills": [
+          "Electrical & Electronics",
+          "Mechanical Workshop",
+          "CAD / Surveying"
+        ]
+      },
+      {
+        "id": "m-10-poly-2",
+        "title": "Complete Hands-on Industrial Training",
+        "description": "Leverage PMKVY, HIMAYAT (J&K), Kushal Yuva Program (Bihar), or Birsa Sarathi (Jharkhand) for practical certifications.",
+        "exams": [
+          "NSDC Trade Certification"
+        ],
+        "skills": [
+          "Industrial Safety",
+          "Equipment Maintenance",
+          "Field Readiness"
+        ]
+      },
+      {
+        "id": "m-10-poly-3",
+        "title": "Direct Jobs or Lateral Entry to B.Tech",
+        "description": "Apply for Railways, Defence, PSU technician roles, or enter 2nd-year B.Tech via lateral entry.",
+        "exams": [
+          "RRB Technician",
+          "B.Tech Lateral Entry (LEET)"
+        ],
+        "skills": [
+          "Applied Engineering",
+          "Supervisory Leadership"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "after-10th-commerce",
+    "title": "Commerce → Finance, CA & Business Track",
+    "stream": "Management",
+    "stage": "After 10th",
+    "summary": "Build expertise in Accountancy, Business Studies, and Economics toward CA, CS, CMA, B.Com, or BBA.",
+    "duration": "2 Years (10+2) + 3 to 5 Years",
+    "milestones": [
+      {
+        "id": "m-10-com-1",
+        "title": "Take Commerce in Class 11–12",
+        "description": "Master Accountancy, Business Studies, Economics, and Applied Mathematics.",
+        "exams": [
+          "JKBOSE / BSEB / JAC Class 12",
+          "CBSE Class 12"
+        ],
+        "skills": [
+          "Financial Accounting",
+          "Quantitative Aptitude",
+          "Micro & Macro Economics"
+        ]
+      },
+      {
+        "id": "m-10-com-2",
+        "title": "Register for CA Foundation / CUET / JIPMAT",
+        "description": "Target ICAI CA Foundation, ICSI CS, CMA, or entrance tests for BBA/B.Com (including IIM Jammu, IIM Bodh Gaya & IIM Ranchi IPM).",
+        "exams": [
+          "CA Foundation",
+          "CUET UG",
+          "JIPMAT"
+        ],
+        "skills": [
+          "Taxation Basics",
+          "Corporate Law",
+          "Business Analytics"
+        ]
+      },
+      {
+        "id": "m-10-com-3",
+        "title": "Undergraduate & Professional Credentials",
+        "description": "Complete B.Com (Hons), BBA, or CA/CS/CMA toward careers in Banking, Auditing, and Finance.",
+        "exams": [
+          "CA Intermediate & Final",
+          "IBPS / SBI PO"
+        ],
+        "skills": [
+          "Auditing",
+          "Financial Modelling",
+          "Corporate Governance"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "after-10th-arts-humanities",
+    "title": "Arts & Humanities → Civil Services, Law & Media",
+    "stream": "Humanities",
+    "stage": "After 10th",
+    "summary": "Explore History, Political Science, Psychology, Sociology, and Languages for UPSC, Law, Journalism, and Design.",
+    "duration": "2 Years (10+2) + 3 to 5 Years",
+    "milestones": [
+      {
+        "id": "m-10-art-1",
+        "title": "Choose Humanities Subjects in Class 11–12",
+        "description": "Study History, Political Science, Psychology, Sociology, or Fine Arts with strong reading & writing habits.",
+        "exams": [
+          "JKBOSE / BSEB / JAC Class 12",
+          "CUET UG"
+        ],
+        "skills": [
+          "Critical Reading",
+          "Essay Writing",
+          "Civic & Historical Analysis"
+        ]
+      },
+      {
+        "id": "m-10-art-2",
+        "title": "Target Degree & Professional Entrances",
+        "description": "Choose B.A. (Hons), Integrated Law (BA LLB via CLAT), Mass Communication, Journalism, Fine Arts, or Hotel Management.",
+        "exams": [
+          "CLAT",
+          "CUET UG",
+          "NCHM JEE",
+          "NID / UCEED"
+        ],
+        "skills": [
+          "Legal Reasoning",
+          "Public Speaking",
+          "Visual Storytelling"
+        ]
+      },
+      {
+        "id": "m-10-art-3",
+        "title": "Launch Public Service, Media or Creative Career",
+        "description": "Prepare for UPSC, State PSCs (JKPSC / BPSC / JPSC), Judiciary, Teaching (B.Ed), Journalism, or Hospitality Leadership.",
+        "exams": [
+          "UPSC CSE",
+          "JKPSC / BPSC / JPSC",
+          "UGC NET"
+        ],
+        "skills": [
+          "Policy Research",
+          "Editorial Reporting",
+          "Administrative Leadership"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "after-12th-science-tech",
+    "title": "After 12th Science → B.Tech, BCA, B.Sc & Pure Sciences",
+    "stream": "Engineering",
+    "stage": "After 12th",
+    "summary": "Direct roadmap for 12th Science graduates choosing between B.Tech, BCA, and B.Sc Research degrees.",
+    "duration": "3 to 4 Years",
+    "milestones": [
+      {
+        "id": "m-12-sci-1",
+        "title": "Finalize Admission & Scholarship Applications",
+        "description": "Apply through JoSAA, JKBOPEE, BCECEB UGEAC, JCECEB, or CUET, and activate PMSSS, BSCC, or Guruji Student Credit Card.",
+        "exams": [
+          "JEE Main",
+          "JKCET / BCECEB / JCECEB",
+          "CUET UG"
+        ],
+        "skills": [
+          "College Shortlisting",
+          "Document Readiness"
+        ]
+      },
+      {
+        "id": "m-12-sci-2",
+        "title": "Build Core Technical Portfolio (Years 1–3)",
+        "description": "Master Data Structures, Cybersecurity, AI/ML, or Lab Research via SWAYAM & AICTE free technical courses.",
+        "exams": [
+          "NPTEL / SWAYAM Certifications"
+        ],
+        "skills": [
+          "Python / Java / Web Dev",
+          "Git & Cloud",
+          "Lab Instrumentation"
+        ]
+      },
+      {
+        "id": "m-12-sci-3",
+        "title": "Internships, Capstone & Higher Studies",
+        "description": "Complete summer internships at IIT/NIT/industry, then target Software/Core placements or GATE / JAM.",
+        "exams": [
+          "GATE",
+          "IIT JAM",
+          "NIMCET (for MCA)"
+        ],
+        "skills": [
+          "System Architecture",
+          "Technical Interviewing",
+          "Research Writing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "after-12th-medical-healthcare",
+    "title": "After 12th PCB → MBBS, BDS, BAMS, Nursing & Pharmacy",
+    "stream": "Medical",
+    "stage": "After 12th",
+    "summary": "Structured medical & healthcare degree pathway after Class 12 Biology in J&K and national institutes.",
+    "duration": "4 to 5.5 Years",
+    "milestones": [
+      {
+        "id": "m-12-med-1",
+        "title": "Counselling & Seat Allotment",
+        "description": "Participate in MCC (AIIMS) and state NEET rounds via JKBOPEE, BCECEB UGMAC (Bihar), or JCECEB (Jharkhand).",
+        "exams": [
+          "NEET UG",
+          "JKBOPEE / BCECEB / JCECEB"
+        ],
+        "skills": [
+          "Counselling Choice Filling",
+          "Domicile Verification"
+        ]
+      },
+      {
+        "id": "m-12-med-2",
+        "title": "Pre-Clinical & Clinical Rotations",
+        "description": "Complete Anatomy, Pathology, Pharmacology, and hands-on hospital ward rotations.",
+        "exams": [
+          "University Professional Exams"
+        ],
+        "skills": [
+          "Clinical Diagnosis",
+          "Patient Empathy",
+          "Pharmacy Compounding"
+        ]
+      },
+      {
+        "id": "m-12-med-3",
+        "title": "Internship & Postgraduate Specialization",
+        "description": "Finish mandatory rotatory internship and prepare for NEET PG, INI-CET, GPAT, or State Health Service recruitment.",
+        "exams": [
+          "NEET PG / NEXT",
+          "INI-CET",
+          "GPAT"
+        ],
+        "skills": [
+          "Emergency Care",
+          "Medical Ethics",
+          "Clinical Research"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "after-12th-management-commerce",
+    "title": "After 12th → IPM (IIM Jammu), BBA, B.Com & Banking",
+    "stream": "Management",
+    "stage": "After 12th",
+    "summary": "Pathway into corporate management, entrepreneurship, chartered accountancy, and financial economics.",
+    "duration": "3 to 5 Years",
+    "milestones": [
+      {
+        "id": "m-12-mgmt-1",
+        "title": "Qualify IPM / CUET / Professional Entrances",
+        "description": "Appear for JIPMAT (IIM Jammu & IIM Bodh Gaya IPM), IPMAT (IIM Ranchi), CUET, or CA/CS/CMA intermediate stages.",
+        "exams": [
+          "JIPMAT",
+          "IPMAT",
+          "CUET UG",
+          "CA Foundation"
+        ],
+        "skills": [
+          "Data Interpretation",
+          "Verbal Ability",
+          "Accounting Principles"
+        ]
+      },
+      {
+        "id": "m-12-mgmt-2",
+        "title": "Acquire Digital Business & Finance Skills",
+        "description": "Combine degree coursework with Google Digital Skills, HP LIFE Entrepreneurship, and Excel/Financial Modelling.",
+        "exams": [
+          "Google Digital Skills",
+          "NISM Certifications"
+        ],
+        "skills": [
+          "Digital Marketing",
+          "Financial Analysis",
+          "Business Strategy"
+        ]
+      },
+      {
+        "id": "m-12-mgmt-3",
+        "title": "Corporate Roles, MBA or Startup Launch",
+        "description": "Transition to corporate analyst roles, launch ventures via J&K startup initiatives, or crack CAT for top IIMs.",
+        "exams": [
+          "CAT",
+          "XAT",
+          "JK Bank / IBPS PO"
+        ],
+        "skills": [
+          "Leadership",
+          "Product Management",
+          "Capital Budgeting"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "after-12th-creative-law-govt",
+    "title": "After 12th → Law (LLB), Design, Animation & Defence",
+    "stream": "Creative",
+    "stage": "After 12th",
+    "summary": "Multidisciplinary creative, legal, and uniform-service careers open to students from any Class 12 stream.",
+    "duration": "3 to 5 Years",
+    "milestones": [
+      {
+        "id": "m-12-cre-1",
+        "title": "Select Specialized Entrance Track",
+        "description": "Choose CLAT (5-yr BA LLB), NDA (Armed Forces), UCEED/NID/NIFT (Design), or Animation & Game Development programs.",
+        "exams": [
+          "CLAT",
+          "NDA",
+          "UCEED",
+          "NID DAT"
+        ],
+        "skills": [
+          "Visual Portfolio",
+          "Legal Comprehension",
+          "Physical & SSB Readiness"
+        ]
+      },
+      {
+        "id": "m-12-cre-2",
+        "title": "Build Real Projects, Moot Courts or Studio Work",
+        "description": "Develop UX/UI case studies, 3D/VFX reels, journalistic articles, or moot court briefs during undergrad years.",
+        "exams": [
+          "University Studio Juries",
+          "Moot Court Competitions"
+        ],
+        "skills": [
+          "UI/UX & Typography",
+          "Video & VFX",
+          "Constitutional Law"
+        ]
+      },
+      {
+        "id": "m-12-cre-3",
+        "title": "Enter Practice, Studios or National Services",
+        "description": "Join design studios, media houses, legal chambers, or appear for CDS, SSC, Banking, and UPSC/JKPSC exams.",
+        "exams": [
+          "CDS",
+          "SSC CGL",
+          "AIBE",
+          "JKPSC"
+        ],
+        "skills": [
+          "Portfolio Presentation",
+          "Public Advocacy",
+          "Project Execution"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ug-career-acceleration",
+    "title": "Undergraduate → Competitive Exams, PG & Industry Readiness",
+    "stream": "Humanities",
+    "stage": "Undergraduate",
+    "summary": "Bridge college graduation in J&K to UPSC/JKPSC Civil Services, GATE/CAT/NEET-PG, or high-growth industry placements.",
+    "duration": "Final Year + 1 Year Transition",
+    "milestones": [
+      {
+        "id": "m-ug-1",
+        "title": "Audit Career Goal & Target Exam",
+        "description": "Decide early in 5th/6th semester between Civil Services (UPSC/JKPSC/BPSC/JPSC), MBA (CAT/XAT), M.Tech (GATE), or direct placements.",
+        "exams": [
+          "JKPSC / BPSC / JPSC",
+          "UPSC CSE",
+          "GATE",
+          "CAT / XAT"
+        ],
+        "skills": [
+          "Syllabus Mapping",
+          "Previous-Year Paper Analysis"
+        ]
+      },
+      {
+        "id": "m-ug-2",
+        "title": "Bridge Skill Gaps with Free Govt/Industry Certs",
+        "description": "Complete SWAYAM credit courses, Microsoft Learn, or AICTE emerging tech bootcamps alongside college projects.",
+        "exams": [
+          "SWAYAM / NPTEL Proctored Exam"
+        ],
+        "skills": [
+          "Applied AI / Cloud",
+          "Research Methodology",
+          "Resume & Interview Craft"
+        ]
+      },
+      {
+        "id": "m-ug-3",
+        "title": "Leverage Scholarships, Loans & Placement Drives",
+        "description": "Apply for state scholarships (NSP, Bihar PMS, e-Kalyan Jharkhand, KEI PGSP) and state credit cards / PM Vidyalaxmi for PG funding.",
+        "exams": [
+          "JKSSB / BSSC / JSSC",
+          "IBPS / RBI Grade B",
+          "Campus Interviews"
+        ],
+        "skills": [
+          "Group Discussion",
+          "Mock Interviews",
+          "Financial Planning"
+        ]
+      }
+    ]
+  }
+]

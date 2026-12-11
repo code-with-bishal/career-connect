@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Guidance Roadmaps — Career Connect</title>
+  <script src="../js/core/theme.js"></script>
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages/roadmap.css">
+</head>
+<body>
+  <header id="app-navbar"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Career Guidance Roadmaps</h1>
+        <p>Interactive milestone trackers after 10th, after 12th, and for undergraduate transitions.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="card roadmap-controls">
+          <div id="stage-tabs" class="stage-tabs" role="tablist" aria-label="Filter roadmaps by stage">
+            <button type="button" class="btn btn-primary btn-sm" data-stage="">All Stages</button>
+            <button type="button" class="btn btn-outline btn-sm" data-stage="After 10th">After 10th</button>
+            <button type="button" class="btn btn-outline btn-sm" data-stage="After 12th">After 12th</button>
+            <button type="button" class="btn btn-outline btn-sm" data-stage="Undergraduate">Undergraduate</button>
+          </div>
+          <div style="display:flex; gap:var(--space-2); align-items:center;">
+            <label for="stream-select" class="form-label" style="margin:0;">Stream:</label>
+            <select id="stream-select" class="form-control" style="width:auto;">
+              <option value="">All Streams</option>
+              <option value="Engineering">Engineering</option>
+              <option value="Medical">Medical</option>
+              <option value="Management">Management</option>
+              <option value="Humanities">Humanities</option>
+              <option value="Creative">Creative</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="card roadmap-progress-card">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:var(--space-3);">
+            <strong>Overall Milestone Progress</strong>
+            <span id="roadmap-progress-label" class="badge badge-success">0 / 0 Completed (0%)</span>
+          </div>
+          <div class="progress-meter">
+            <div id="roadmap-progress-fill" class="progress-meter-fill" style="width:0%;"></div>
+          </div>
+        </div>
+
+        <div id="roadmap-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="app-footer"></footer>
+  <script type="module" src="../js/pages/roadmap.js"></script>
+</body>
+</html>

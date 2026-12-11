@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Aptitude Test — Career Connect</title>
+  <script src="../js/core/theme.js"></script>
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/pages/test.css">
+</head>
+<body>
+  <header id="app-navbar"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Practical Career &amp; Admissions Diagnostic</h1>
+        <p>Answer 10 real-world questions (interests, academic stage, fee budget, and mobility) to get your Plan A/B roadmap, eligible scholarships, and matching colleges across J&amp;K, Bihar &amp; Jharkhand.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container test-shell">
+        <div id="test-intro" class="card card-body">
+          <h2>Build Your Real-World Career &amp; College Plan</h2>
+          <p class="muted" style="margin-top:var(--space-2);">Unlike generic quizzes, this 10-step diagnostic combines your aptitude strengths with your current class/stage, family fee budget, hostel preference, and state counselling system (JKBOPEE, BCECEB, JCECEB) to recommend practical Plan A &amp; Plan B options.</p>
+          <div style="display:flex; flex-wrap:wrap; gap:var(--space-3); margin-top:var(--space-5);">
+            <button id="start-test-btn" type="button" class="btn btn-accent">Start 10-Step Diagnostic</button>
+            <a href="roadmap.html" class="btn btn-outline">Browse All Roadmaps</a>
+          </div>
+        </div>
+
+        <div id="test-wizard" class="card card-body hidden" aria-live="polite">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <span id="step-section" class="badge badge-primary">Section</span>
+            <span id="step-counter" class="muted">Question 1 of 10</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+          <h2 id="question-prompt"></h2>
+          <div id="question-options" class="options-grid"></div>
+          <div class="test-nav">
+            <button id="prev-step-btn" type="button" class="btn btn-outline">Previous</button>
+            <button id="next-step-btn" type="button" class="btn btn-primary">Next</button>
+          </div>
+        </div>
+
+        <div id="test-results" class="hidden" aria-live="polite">
+          <div class="card card-body">
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:var(--space-3);">
+              <div>
+                <span class="badge badge-success">Diagnostic Complete</span>
+                <h2 id="result-headline" style="margin-top:var(--space-2);">Top Match</h2>
+              </div>
+              <div style="display:flex; flex-wrap:wrap; gap:var(--space-2);">
+                <button id="print-plan-btn" type="button" class="btn btn-outline btn-sm">Print / Save PDF</button>
+                <button id="retake-test-btn" type="button" class="btn btn-outline btn-sm">Retake</button>
+                <a href="dashboard.html" class="btn btn-primary btn-sm">View in Dashboard</a>
+              </div>
+            </div>
+            <div id="score-bars" class="score-bars"></div>
+          </div>
+
+          <div id="action-plan-box" class="card card-body action-plan-card"></div>
+
+          <div style="margin-top:var(--space-8);">
+            <h3>Recommended Scholarships &amp; Financial Aid</h3>
+            <div id="matched-schemes" class="grid grid-2" style="margin-top:var(--space-4);"></div>
+          </div>
+
+          <div style="margin-top:var(--space-8);">
+            <h3>Stage-Matched Career Roadmaps</h3>
+            <div id="matched-roadmaps" class="grid grid-2" style="margin-top:var(--space-4);"></div>
+          </div>
+
+          <div style="margin-top:var(--space-8);">
+            <h3>Budget- &amp; State-Matched Institutions</h3>
+            <div id="matched-colleges" class="grid grid-3" style="margin-top:var(--space-4);"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="app-footer"></footer>
+  <script type="module" src="../js/pages/test.js"></script>
+</body>
+</html>
